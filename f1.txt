@@ -1,0 +1,5 @@
+total 0
+drwxr-xr-x  4 franzorlando  staff  128 Nov 22 22:44 .
+drwxr-xr-x  3 franzorlando  staff   96 Nov 22 22:34 ..
+drwxr-xr-x  9 franzorlando  staff  288 Nov 22 22:35 .git
+-rw-r--r--  1 franzorlando  staff    0 Nov 22 22:44 f1.txt
